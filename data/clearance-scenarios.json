@@ -1,0 +1,104 @@
+{
+  "scenarios": [
+    {
+      "id": "fedb82ae-428d-4340-95d6-48fcfebe8f05",
+      "name": "清货方案 2026/6/4",
+      "createdAt": "2026-06-04T11:34:43.574Z",
+      "updatedAt": "2026-06-04T11:34:43.574Z",
+      "assumptions": {
+        "exchangeRate": 7.2,
+        "clearanceProviderAllocationRate": 0.6,
+        "onsiteAllocationRate": 0.25,
+        "offsiteAllocationRate": 0.15,
+        "offsiteAdvanceFactor": 1,
+        "clearanceProviderAdvanceFactor": 0.3,
+        "offsitePromotionsPerWeek": 1,
+        "platformStorageFeePerUnitWeek": 0,
+        "providerIncludesPlatformFee": true
+      },
+      "skus": []
+    },
+    {
+      "id": "id-1780572581727-jet8kicip3",
+      "name": "清货预测模型样例",
+      "createdAt": "2026-06-04T11:29:41.727Z",
+      "updatedAt": "2026-06-04T11:34:43.574Z",
+      "assumptions": {
+        "exchangeRate": 7.2,
+        "clearanceProviderAllocationRate": 0.6,
+        "onsiteAllocationRate": 0.25,
+        "offsiteAllocationRate": 0.15,
+        "offsiteAdvanceFactor": 1,
+        "clearanceProviderAdvanceFactor": 0.3,
+        "offsitePromotionsPerWeek": 1,
+        "platformStorageFeePerUnitWeek": 0,
+        "providerIncludesPlatformFee": true
+      },
+      "skus": [
+        {
+          "id": "id-1780572581727-gknozmw9wm",
+          "sku": "SKU-001",
+          "asin": "B0XXXXX001",
+          "productName": "Example 瑜伽垫",
+          "currentStock": 500,
+          "purchaseUnitCost": 2.57,
+          "firstLegUnitCost": 1.11,
+          "platformCommissionRate": 0.15,
+          "fulfillmentFee": 4.5,
+          "refundRate": 0.08,
+          "adFeeRate": 0.3,
+          "onsitePrice": 14.99,
+          "offsitePrice": 9.99,
+          "clearanceProviderPrice": 5,
+          "onsiteWeeklySales": 35,
+          "offsiteWeeklySales": 140,
+          "clearanceProviderWeeklySales": 300,
+          "offsitePromotionFeePerTime": 350,
+          "clearanceProviderCommissionRate": 0.3
+        },
+        {
+          "id": "id-1780572581727-ebno9s5h4qi",
+          "sku": "SKU-002",
+          "asin": "B0XXXXX002",
+          "productName": "Example 手机支架",
+          "currentStock": 1200,
+          "purchaseUnitCost": 0.72,
+          "firstLegUnitCost": 0.35,
+          "platformCommissionRate": 0.15,
+          "fulfillmentFee": 3.2,
+          "refundRate": 0.07,
+          "adFeeRate": 0.25,
+          "onsitePrice": 9.99,
+          "offsitePrice": 6.99,
+          "clearanceProviderPrice": 3.5,
+          "onsiteWeeklySales": 56,
+          "offsiteWeeklySales": 210,
+          "clearanceProviderWeeklySales": 720,
+          "offsitePromotionFeePerTime": 560,
+          "clearanceProviderCommissionRate": 0.3
+        },
+        {
+          "id": "id-1780572581727-ob1r1455hx",
+          "sku": "SKU-003",
+          "asin": "B0XXXXX003",
+          "productName": "Example LED灯带",
+          "currentStock": 800,
+          "purchaseUnitCost": 1.67,
+          "firstLegUnitCost": 0.83,
+          "platformCommissionRate": 0.15,
+          "fulfillmentFee": 3.8,
+          "refundRate": 0.09,
+          "adFeeRate": 0.28,
+          "onsitePrice": 19.99,
+          "offsitePrice": 12.99,
+          "clearanceProviderPrice": 7,
+          "onsiteWeeklySales": 42,
+          "offsiteWeeklySales": 175,
+          "clearanceProviderWeeklySales": 480,
+          "offsitePromotionFeePerTime": 420,
+          "clearanceProviderCommissionRate": 0.3
+        }
+      ]
+    }
+  ]
+}
